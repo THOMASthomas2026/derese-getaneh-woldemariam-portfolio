@@ -23,7 +23,7 @@
 
   --text-primary: #f3f4f6;
   --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
+  --text-muted: #8e96a4;
 
   --accent-gold: #facc15;
   --accent-amber: #f59e0b;
@@ -105,7 +105,7 @@ html[data-theme="light"] {
 
   --text-primary: #141310;
   --text-secondary: #4b5563;
-  --text-muted: #6b7280;
+  --text-muted: #525a65;
 
   --accent-gold: #b47a0c;
   --accent-amber: #9a6506;
@@ -176,6 +176,11 @@ body {
 a {
   color: inherit;
   transition: color var(--transition);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
 }
 
 img {
@@ -1435,6 +1440,11 @@ html[data-theme="light"] footer {
   .contact-hero-box,
   .page-hero-box {
     padding: 32px 22px;
+  }
+
+  .about-hero-box {
+    grid-template-columns: 1fr !important;
+    text-align: center;
   }
 
   .grid,

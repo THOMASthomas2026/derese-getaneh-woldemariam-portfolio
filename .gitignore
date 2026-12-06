@@ -13,3 +13,5 @@ Desktop.ini
 
 # Local project metadata.sidecar/
 .sidecar/
+
+.wrangler/
