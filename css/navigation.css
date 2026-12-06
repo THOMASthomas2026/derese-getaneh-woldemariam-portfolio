@@ -1,5 +1,5 @@
-﻿/* =========================================================
-   GLOBAL NAVIGATION — CLEAN FINAL VERSION
+/* =========================================================
+   GLOBAL FIXED NAVIGATION & THEME TOGGLE
    ========================================================= */
 
 html,
@@ -8,35 +8,41 @@ body {
   overflow-x: hidden;
 }
 
-/* ================= HEADER ================= */
+/* ================= FIXED HEADER ================= */
 
 header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 1000;
-
   width: 100%;
-  height: 82px;
+  height: var(--nav-height);
   box-sizing: border-box;
-
-  background: rgba(243, 240, 232, .88);
+  background: var(--header-bg);
   backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
 
-  border-bottom: 1px solid rgba(36, 72, 59, .14);
-  box-shadow: 0 4px 24px rgba(23, 35, 31, .05);
+header.scrolled {
+  box-shadow: var(--shadow-sm);
+  border-bottom-color: var(--border-strong);
 }
 
 header .wrap.bar {
-  width: min(var(--max), calc(100% - 28px));
-  height: 82px;
-
+  width: min(var(--max), calc(100% - 32px));
+  height: var(--nav-height);
   margin: 0 auto;
   padding: 0;
-
   display: flex;
   align-items: center;
-
-  gap: 20px;
+  justify-content: space-between;
+  gap: 18px;
   box-sizing: border-box;
 }
 
@@ -44,46 +50,99 @@ header .wrap.bar {
 
 header .brand {
   flex: 0 0 auto;
-
-  width: 150px;
-  min-width: 150px;
-
   margin: 0;
   padding: 0;
-
   white-space: nowrap;
-
   text-decoration: none;
-
-  font-family: "Libre Baskerville", serif;
-  font-size: 1rem;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   line-height: 1.2;
-
-  color: var(--green);
+  color: var(--text-primary);
+  transition: color var(--transition);
 }
 
 header .brand:hover {
-  color: var(--accent);
+  color: var(--accent-gold);
 }
 
-/* ================= MENU ================= */
+/* ================= HEADER CONTROLS ================= */
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+.theme-toggle .icon-sun {
+  display: block;
+}
+
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+html[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+html[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+/* ================= MENU BUTTON ================= */
 
 header .menu {
   display: none;
-
   flex: 0 0 auto;
-
-  margin-left: auto;
-  padding: 8px 12px;
-
-  background: transparent;
-  border: 1px solid var(--line);
-
-  color: var(--ink);
-  font: inherit;
-
+  padding: 7px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
   cursor: pointer;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+header .menu:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
 }
 
 /* ================= NAV ================= */
@@ -91,60 +150,45 @@ header .menu {
 header .nav {
   flex: 1 1 auto;
   min-width: 0;
-
   display: flex;
   align-items: center;
   justify-content: flex-end;
-
-  gap: clamp(7px, 1vw, 15px);
-
+  gap: clamp(6px, 0.85vw, 13px);
   margin: 0;
   padding: 0;
-
   box-sizing: border-box;
 }
 
 header .nav a {
   flex: 0 0 auto;
-
   position: relative;
-
   margin: 0;
-  padding: 0;
-
+  padding: 4px 0;
   white-space: nowrap;
-
   text-decoration: none;
-
-  font-size: clamp(.60rem, .72vw, .78rem);
+  font-size: clamp(0.66rem, 0.72vw, 0.80rem);
   font-weight: 500;
   line-height: 1.2;
-
-  color: #405049;
+  color: var(--nav-link);
+  transition: color var(--transition);
 }
 
-header .nav a:hover {
-  color: var(--green);
-}
-
-/* ================= ACTIVE ================= */
-
+header .nav a:hover,
 header .nav a.active,
 header .nav a[aria-current="page"] {
-  color: var(--green);
+  color: var(--accent-gold);
+  font-weight: 600;
 }
 
 header .nav a:not(.platform)::after {
   content: "";
-
   position: absolute;
   left: 0;
-  bottom: -6px;
-
+  bottom: -2px;
   width: 0;
-  height: 1px;
-
-  background: var(--accent);
+  height: 1.5px;
+  background: var(--accent-gold);
+  transition: width var(--transition);
 }
 
 header .nav a:not(.platform):hover::after,
@@ -153,26 +197,23 @@ header .nav a:not(.platform)[aria-current="page"]::after {
   width: 100%;
 }
 
-/* ================= PLATFORM ================= */
+/* ================= PLATFORM CTA ================= */
 
 header .nav .platform {
   flex: 0 0 auto;
-
-  padding: 7px 9px;
-
-  color: #fff;
-  background: var(--green);
-
-  border: 1px solid var(--green);
-  border-radius: 3px;
-
+  padding: 7px 12px;
+  color: var(--btn-primary-ink);
+  background: var(--btn-primary-bg);
+  border: 1px solid var(--btn-primary-bg);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
   white-space: nowrap;
 }
 
 header .nav .platform:hover {
-  color: #fff;
-  background: var(--accent);
-  border-color: var(--accent);
+  color: var(--btn-primary-ink);
+  background: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
 }
 
 header .nav .platform::after {
@@ -180,100 +221,79 @@ header .nav .platform::after {
 }
 
 /* =========================================================
-   TABLET
-   701px — 999px
-   FULL NAVIGATION, HORIZONTALLY SCROLLABLE
+   TABLET (701px - 1100px)
    ========================================================= */
 
-@media (min-width: 701px) and (max-width: 999px) {
-
+@media (min-width: 701px) and (max-width: 1100px) {
   header .wrap.bar {
-    gap: 14px;
+    gap: 12px;
   }
 
   header .brand {
-    width: 135px;
-    min-width: 135px;
-    font-size: .92rem;
+    font-size: 0.94rem;
   }
 
   header .nav {
     justify-content: flex-start;
-
     overflow-x: auto;
     overflow-y: hidden;
-
     flex-wrap: nowrap;
-
-    padding-bottom: 4px;
-
-    scrollbar-width: thin;
+    padding-bottom: 2px;
+    scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
 
-  header .nav a {
-    font-size: .70rem;
+  header .nav::-webkit-scrollbar {
+    display: none;
   }
 
-  header .nav .platform {
-    flex: 0 0 auto;
+  header .nav a {
+    font-size: 0.74rem;
   }
 }
 
 /* =========================================================
-   MOBILE
-   700px AND BELOW
+   MOBILE (700px AND BELOW)
    ========================================================= */
 
 @media (max-width: 700px) {
-
   header {
-    height: 76px;
+    height: 70px;
   }
 
   header .wrap.bar {
     width: calc(100% - 28px);
-    height: 76px;
+    height: 70px;
   }
 
   header .brand {
-    width: auto;
-    min-width: 0;
-    max-width: 220px;
-
+    max-width: 190px;
     overflow: hidden;
     text-overflow: ellipsis;
   }
 
   header .menu {
-    display: block;
+    display: inline-flex;
+    align-items: center;
   }
 
   header .nav {
     display: none;
-
-    position: absolute;
-
-    top: 76px;
+    position: fixed;
+    top: 70px;
     left: 14px;
     right: 14px;
-
     flex-direction: column;
     align-items: stretch;
-
-    gap: 0;
-
+    gap: 2px;
     padding: 16px;
-
-    max-height: calc(100vh - 92px);
-
+    max-height: calc(100vh - 86px);
     overflow-x: hidden;
     overflow-y: auto;
-
-    background: var(--paper);
-
-    border: 1px solid var(--line);
-    box-shadow: var(--shadow);
+    background: var(--bg-surface-solid);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
   }
 
   header .nav.is-open {
@@ -282,37 +302,26 @@ header .nav .platform::after {
 
   header .nav a {
     width: 100%;
+    padding: 10px 4px;
+    font-size: 0.92rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
 
-    padding: 9px 2px;
+  header .nav a:last-of-type {
+    border-bottom: 0;
+  }
 
-    font-size: .86rem;
+  header .nav a:not(.platform)::after {
+    display: none;
   }
 
   header .nav .platform {
-    margin-top: 6px;
+    margin-top: 10px;
     text-align: center;
+    padding: 11px 14px;
   }
 
   body.menu-open {
     overflow: hidden;
-  }
-}
-
-/* ================= SMALL PHONES ================= */
-
-@media (max-width: 380px) {
-
-  header .wrap.bar {
-    width: calc(100% - 22px);
-  }
-
-  header .brand {
-    max-width: 180px;
-  }
-
-  header .nav {
-    left: 10px;
-    right: 10px;
-    padding: 14px;
   }
 }

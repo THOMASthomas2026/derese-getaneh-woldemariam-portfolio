@@ -3,487 +3,469 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-
 <title>Contact | Derese Getaneh Woldemariam</title>
+<meta name="description" content="Contact Derese Getaneh Woldemariam — English Language Teacher and Trainer at VIVA English Language Training Center in Debre Berhan, Ethiopia.">
+<meta name="theme-color" content="#0b0a08">
 
-<meta name="description" content="Contact Derese Getaneh Woldemariam, English Language Teacher.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Derese Getaneh Woldemariam">
+<meta property="og:description" content="Reach Teacher Derese Getaneh Woldemariam by phone, Telegram (@dagiboss11223344), Facebook, or email.">
 
-<meta name="theme-color" content="#f3f0e8">
-
+<script>try{var t=localStorage.getItem("dgw-theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch(_){document.documentElement.dataset.theme="dark"}</script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/navigation.css">
 <script defer src="js/config.js"></script>
 <script defer src="js/main.js"></script>
 
 <style>
-.contact-hero{
-  position:relative;
-  padding:70px 0 45px;
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 24px;
+  align-items: stretch;
 }
 
-.contact-hero-box{
-  position:relative;
-  overflow:hidden;
-  padding:55px;
-  border:1px solid rgba(36,72,59,.14);
-  background:
-    linear-gradient(135deg,rgba(255,254,250,.96),rgba(231,238,232,.9));
-  box-shadow:0 22px 60px rgba(23,35,31,.08);
+.contact-info {
+  padding: 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.contact-hero-box:after{
-  content:"";
-  position:absolute;
-  width:280px;
-  height:280px;
-  right:-100px;
-  top:-120px;
-  border-radius:50%;
-  background:rgba(178,138,74,.12);
+.contact-info h2 {
+  margin: 0 0 24px;
+  font-size: 1.7rem;
+  line-height: 1.3;
 }
 
-.contact-hero-box > *{
-  position:relative;
-  z-index:1;
+.contact-list {
+  display: grid;
+  gap: 14px;
 }
 
-.contact-hero-box h1{
-  margin:10px 0 15px;
-  max-width:750px;
-  font:700 clamp(2.7rem,6vw,5rem)/1.05 "Libre Baskerville",serif;
-  letter-spacing:-.05em;
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--panel-dark-line);
+  transition: border-color var(--transition), background-color var(--transition);
 }
 
-.contact-hero-box p{
-  max-width:700px;
-  margin:0;
-  color:var(--muted);
-  font-size:1.08rem;
+.contact-item:hover {
+  border-color: var(--gold-soft);
+  background: rgba(255, 255, 255, 0.08);
 }
 
-.contact-layout{
-  display:grid;
-  grid-template-columns:.82fr 1.18fr;
-  gap:22px;
-  align-items:stretch;
+.contact-icon {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(212, 180, 117, 0.16);
+  color: var(--gold-soft);
 }
 
-.contact-info{
-  padding:38px;
-  background:var(--green);
-  color:#fff;
-  border:0;
+.contact-icon svg {
+  width: 18px;
+  height: 18px;
 }
 
-.contact-info h2{
-  margin:0 0 28px;
-  font:700 1.7rem/1.3 "Libre Baskerville",serif;
+.contact-item .kicker {
+  margin-bottom: 4px;
+  font-size: 0.68rem;
 }
 
-.contact-item{
-  padding:18px 0;
-  border-top:1px solid rgba(255,255,255,.16);
+.contact-links-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.contact-item:first-of-type{
-  border-top:0;
+.contact-item a {
+  color: var(--panel-dark-ink);
+  text-decoration: none;
+  font-weight: 600;
+  word-break: break-word;
 }
 
-.contact-item .kicker{
-  color:#d8bb83;
-  margin-bottom:5px;
+.contact-item a:hover {
+  color: var(--gold-soft);
+  text-decoration: underline;
 }
 
-.contact-item a{
-  color:#fff;
-  text-decoration:none;
-  font-weight:600;
+.contact-form-card {
+  padding: 38px;
 }
 
-.contact-item a:hover{
-  color:#e1c88f;
+.contact-form-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.7rem;
+  line-height: 1.3;
 }
 
-.contact-form-card{
-  padding:38px;
+.contact-form-intro {
+  margin: 0 0 28px;
+  color: var(--muted);
 }
 
-.contact-form-card h2{
-  margin:0 0 8px;
-  font:700 1.7rem/1.3 "Libre Baskerville",serif;
+.contact-form {
+  display: grid;
+  gap: 18px;
 }
 
-.contact-form-intro{
-  margin:0 0 28px;
-  color:var(--muted);
+.form-field {
+  display: grid;
+  gap: 7px;
 }
 
-.contact-form{
-  display:grid;
-  gap:19px;
-}
-
-.form-field{
-  display:grid;
-  gap:7px;
-}
-
-.form-field label{
-  font-size:.86rem;
-  font-weight:700;
-  color:var(--ink);
+.form-field label {
+  font-size: 0.86rem;
+  font-weight: 700;
 }
 
 .form-field input,
-.form-field textarea{
-  width:100%;
-  border:1px solid #cfd5ce;
-  background:#fffefa;
-  color:var(--ink);
-  padding:13px 14px;
-  border-radius:3px;
-  font:inherit;
-  outline:none;
-  transition:border-color .2s,box-shadow .2s,background .2s;
+.form-field textarea {
+  width: 100%;
+  border: 1px solid var(--input-border);
+  padding: 13px 14px;
+  border-radius: var(--radius-sm);
+  font: inherit;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
 }
 
-.form-field input{
-  min-height:48px;
+.form-field input {
+  min-height: 48px;
 }
 
-.form-field textarea{
-  min-height:155px;
-  resize:vertical;
+.form-field textarea {
+  min-height: 155px;
+  resize: vertical;
 }
 
-.form-field input:focus,
-.form-field textarea:focus{
-  border-color:var(--green);
-  box-shadow:0 0 0 3px rgba(36,72,59,.09);
-  background:#fff;
+.form-submit {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+  min-width: 170px;
+  padding: 13px 22px;
+  border-radius: var(--radius-sm);
+  font: 600 0.92rem var(--font-sans);
+  cursor: pointer;
+  transition: all var(--transition);
 }
 
-.form-submit{
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  width:max-content;
-  min-width:170px;
-  padding:13px 20px;
-  border:1px solid var(--green);
-  border-radius:3px;
-  background:var(--green);
-  color:#fff;
-  font:600 .9rem "DM Sans",sans-serif;
-  cursor:pointer;
-  transition:all .2s;
+.form-submit:hover {
+  transform: translateY(-2px);
 }
 
-.form-submit:hover{
-  background:var(--accent);
-  border-color:var(--accent);
-  transform:translateY(-2px);
+.contact-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 0.84rem;
 }
 
-.contact-note{
-  margin-top:18px;
-  color:var(--muted);
-  font-size:.82rem;
+.location-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
 }
 
-.location-card{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
-  padding:28px 32px;
+.location-card h3 {
+  margin: 0 0 5px;
+  font-size: 1.25rem;
 }
 
-.location-card h3{
-  margin:0 0 5px;
-  font:700 1.25rem "Libre Baskerville",serif;
+.location-card p {
+  margin: 0;
+  color: var(--muted);
 }
 
-.location-card p{
-  margin:0;
-  color:var(--muted);
-}
-
-@media(max-width:800px){
-  .contact-hero-box{
-    padding:38px 25px;
-  }
-
-  .contact-layout{
-    grid-template-columns:1fr;
+@media (max-width: 860px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
   }
 
   .contact-info,
-  .contact-form-card{
-    padding:30px 25px;
+  .contact-form-card {
+    padding: 28px 22px;
   }
 
-  .location-card{
-    align-items:flex-start;
-    flex-direction:column;
+  .location-card {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 </style>
 </head>
 
 <body>
-
 <a class="skip" href="#main">Skip to content</a>
 
 <header>
-<div class="wrap bar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Derese Getaneh</a>
 
-<a class="brand" href="index.html">Derese Getaneh</a>
+    <nav class="nav" data-nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academic-journey.html">Academic Journey</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="projects.html">Projects</a>
+      <a href="student-impact.html">Student Impact</a>
+      <a href="legacy.html">Legacy</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+      <a href="cv.html">CV</a>
+      <a class="platform" data-platform href="#">Teacher Platform &rarr;</a>
+    </nav>
 
-<button class="menu"
-        data-menu
-        aria-label="Open navigation"
-        aria-expanded="false">
-Menu
-</button>
-
-<nav class="nav" data-nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a> <a href="academic-journey.html">Academic Journey</a>
-<a href="teaching.html">Teaching</a>
-<a href="research.html">Research</a>
-<a href="publications.html">Publications</a>
-<a href="achievements.html">Achievements</a>
-<a href="projects.html">Projects</a>
-<a href="student-impact.html">Student Impact</a>
-<a href="legacy.html">Legacy</a>
-<a href="contact.html" class="active" aria-current="page">Contact</a>
-<a href="cv.html">CV</a>
-<a class="platform" data-platform href="#">Teacher Platform &rarr;</a></nav>
-</div>
+    <div class="header-controls">
+      <button class="menu" data-menu aria-label="Open navigation" aria-expanded="false">
+        Menu
+      </button>
+    </div>
+  </div>
 </header>
 
 <main id="main">
 
-<section class="contact-hero">
-
-<div class="wrap">
-
-<div class="contact-hero-box">
-
-<div class="kicker">Get in Touch</div>
-
-<h1>Contact me about teaching and educational work.</h1>
-
-<p>
-If you would like to discuss teaching, educational activities,
-professional collaboration, or another matter related to my work,
-you can contact me using the details below or send a message through
-the form.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="wrap contact-layout">
-
-
-<aside class="card contact-info">
-
-<div class="kicker">Contact Details</div>
-
-<h2>You can reach me directly.</h2>
-
-
-<div class="contact-item">
-
-<div class="kicker">Email</div>
-
-<a href="mailto:deresegech@gmail.com">
-deresegech@gmail.com
-</a>
-
-</div>
-
-
-<div class="contact-item">
-
-<div class="kicker">Phone</div>
-
-<a href="tel:0921130929">
-0921130929
-</a>
-
-<br>
-
-<a href="tel:0982165373">
-0982165373
-</a>
-
-</div>
-
-
-<div class="contact-item">
-
-<div class="kicker">Facebook</div>
-
-<div>Dere Getaneh Woldemariam Agune</div>
-
-</div>
-
-</aside>
-
-
-<article class="card contact-form-card">
-
-<div class="kicker">Message</div>
-
-<h2>Send me a message.</h2>
-
-<p class="contact-form-intro">
-Use the form below if you would like to contact me about teaching,
-educational activities, professional collaboration, or another enquiry.
-</p>
-
-
-<form
-  class="contact-form"
-  action="https://formspree.io/f/YOUR_FORM_ID"
-  method="POST"
->
-
-<div class="form-field">
-
-<label for="name">
-Name
-</label>
-
-<input
-  type="text"
-  id="name"
-  name="name"
-  autocomplete="name"
-  placeholder="Your name"
-  required
->
-
-</div>
-
-
-<div class="form-field">
-
-<label for="email">
-Email
-</label>
-
-<input
-  type="email"
-  id="email"
-  name="email"
-  autocomplete="email"
-  placeholder="you@example.com"
-  required
->
-
-</div>
-
-
-<div class="form-field">
-
-<label for="message">
-Message
-</label>
-
-<textarea
-  id="message"
-  name="message"
-  placeholder="Write your message here..."
-  required
-></textarea>
-
-</div>
-
-
-<button class="form-submit" type="submit">
-Send Message
-</button>
-
-</form>
-
-<p class="contact-note">
-Please include enough detail in your message for me to understand
-what you would like to discuss.
-</p>
-
-</article>
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="wrap">
-
-<div class="card location-card">
-
-<div>
-
-<div class="kicker">Based in</div>
-
-<h3>Debrebrehan</h3>
-
-<p>English Language Teacher</p>
-
-</div>
-
-<div class="small">
-Derese Getaneh Woldemariam
-</div>
-
-</div>
-
-</div>
-
-</section>
+  <section class="contact-hero">
+    <div class="wrap">
+      <div class="contact-hero-box">
+        <div class="kicker">Get in Touch</div>
+        <h1>Contact me about teaching, training, and academic work.</h1>
+        <p>
+          If you would like to discuss English teaching, inquiries regarding VIVA
+          English Language Training Center, educational activities, or professional
+          collaboration, you can reach me directly using the channels below or send
+          a message through the form.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap contact-layout">
+
+      <aside class="card contact-info">
+        <div>
+          <div class="kicker">Direct Channels</div>
+          <h2>You can reach me directly.</h2>
+
+          <div class="contact-list">
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="kicker">Phone</div>
+                <div class="contact-links-stack">
+                  <a href="tel:0921130929">0921130929</a>
+                  <a href="tel:0982165373">0982165373</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21.94 4.66c.29-1.25-.44-1.74-1.64-1.29L3.16 9.98c-1.17.47-1.16 1.12-.21 1.41l4.4 1.37 10.18-6.42c.48-.29.92-.13.56.19l-8.25 7.44-.31 4.63c.45 0 .65-.21.91-.45l2.18-2.12 4.53 3.34c.84.46 1.44.22 1.65-.77l3.14-14.94z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="kicker">Telegram</div>
+                <div class="contact-links-stack">
+                  <a href="https://t.me/dagiboss11223344" target="_blank" rel="noopener noreferrer">
+                    @dagiboss11223344
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="kicker">Facebook</div>
+                <div class="contact-links-stack">
+                  <a
+                    href="https://www.facebook.com/search/top?q=Dere%20Getaneh%20Woldemariam%20Agune"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Dere Getaneh Woldemariam Agune
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <div class="kicker">Email</div>
+                <div class="contact-links-stack">
+                  <a href="mailto:deresegech@gmail.com">deresegech@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </aside>
+
+      <article class="card contact-form-card">
+        <div class="kicker">Message</div>
+        <h2>Send me a message.</h2>
+        <p class="contact-form-intro">
+          Use the form below if you would like to contact me about teaching,
+          VIVA English Language Training Center, educational activities, or
+          professional collaboration.
+        </p>
+
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="Your name"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <button class="form-submit" type="submit">
+            Send Message
+          </button>
+        </form>
+
+        <p class="contact-note">
+          Please include enough detail in your message for me to understand
+          what you would like to discuss.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="card location-card">
+        <div>
+          <div class="kicker">Based in</div>
+          <h3>Debre Berhan, Ethiopia</h3>
+          <p>English Language Teacher &middot; Trainer at VIVA English Language Training Center</p>
+        </div>
+        <div class="small">
+          Derese Getaneh Woldemariam
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-
 <footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Derese Getaneh Woldemariam</strong>
+        <p>Educator &middot; English Language Trainer &middot; Academic Professional</p>
+        <p class="footer-tagline">Teach with purpose, inspire with passion.</p>
+      </div>
 
-<div class="wrap footer-grid">
+      <div class="footer-nav-col">
+        <div class="footer-nav-heading">Navigation</div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="academic-journey.html">Journey</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="index.html#viva">VIVA</a>
+          <a href="projects.html">Projects</a>
+          <a href="cv.html">CV</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
 
-<span>
-&copy; <span data-year></span> Derese Getaneh Woldemariam
-</span>
+      <div class="footer-contact-col">
+        <div class="footer-nav-heading">Contact</div>
+        <div class="footer-contact-links">
+          <a href="tel:0921130929">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>0921130929</span>
+          </a>
+          <a href="https://t.me/dagiboss11223344" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.66c.29-1.25-.44-1.74-1.64-1.29L3.16 9.98c-1.17.47-1.16 1.12-.21 1.41l4.4 1.37 10.18-6.42c.48-.29.92-.13.56.19l-8.25 7.44-.31 4.63c.45 0 .65-.21.91-.45l2.18-2.12 4.53 3.34c.84.46 1.44.22 1.65-.77l3.14-14.94z"/></svg>
+            <span>@dagiboss11223344</span>
+          </a>
+          <a href="https://www.facebook.com/search/top?q=Dere%20Getaneh%20Woldemariam%20Agune" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a href="mailto:deresegech@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>deresegech@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
 
-<span>
-English Language Teacher · Debrebrehan
-</span>
-
-</div>
-
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> Derese Getaneh Woldemariam. All rights reserved.</span>
+      <span class="footer-credit">Made with <span class="heart" aria-hidden="true">&hearts;</span> by Thomas</span>
+    </div>
+  </div>
 </footer>
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-

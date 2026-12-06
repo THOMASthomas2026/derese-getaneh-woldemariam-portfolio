@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research | Derese Getaneh Woldemariam</title>
 <meta name="description" content="Research and professional development profile of Derese Getaneh Woldemariam, English Language Teacher.">
-<meta name="theme-color" content="#f3f0e8">
+<meta name="theme-color" content="#0b0a08">
+<script>try{var t=localStorage.getItem("dgw-theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch(_){document.documentElement.dataset.theme="dark"}</script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/navigation.css">
 <script defer src="js/config.js"></script>
@@ -26,7 +27,7 @@
   border-radius:50%;
   right:-190px;
   top:-220px;
-  background:rgba(36,72,59,.07);
+  background:var(--bg-gradient-1);
 }
 
 .research-hero:after{
@@ -37,7 +38,7 @@
   border-radius:50%;
   left:-100px;
   bottom:-130px;
-  background:rgba(178,138,74,.08);
+  background:var(--bg-gradient-2);
 }
 
 .research-hero .wrap{
@@ -146,7 +147,7 @@
   padding:21px;
   border:1px solid var(--line);
   border-radius:17px;
-  background:rgba(255,254,250,.75);
+  background:var(--bg-elevated);
 }
 
 .research-point strong{
@@ -180,8 +181,8 @@
 
 .research-pillar:hover{
   transform:translateY(-5px);
-  box-shadow:0 18px 42px rgba(23,35,31,.08);
-  border-color:rgba(178,138,74,.35);
+  box-shadow:0 18px 42px var(--line);
+  border-color:var(--bg-gradient-2);
 }
 
 .pillar-number{
@@ -205,9 +206,9 @@
   padding:38px;
   border-radius:25px;
   background:
-    radial-gradient(circle at 90% 15%,rgba(178,138,74,.13),transparent 30%),
+    radial-gradient(circle at 90% 15%,var(--bg-gradient-2),transparent 30%),
     var(--soft);
-  border:1px solid rgba(36,72,59,.10);
+  border:1px solid var(--line);
 }
 
 .development-panel h2{
@@ -233,8 +234,8 @@
   gap:13px;
   padding:17px 18px;
   border-radius:15px;
-  background:rgba(255,254,250,.78);
-  border:1px solid rgba(36,72,59,.09);
+  background:var(--bg-elevated);
+  border:1px solid var(--bg-gradient-1);
 }
 
 .development-item i{
@@ -263,7 +264,7 @@
   text-align:center;
   border-radius:25px;
   background:var(--surface);
-  border:1px solid rgba(178,138,74,.28);
+  border:1px solid var(--bg-gradient-2);
 }
 
 .research-close h2{
@@ -316,24 +317,28 @@
   <div class="wrap bar">
     <a class="brand" href="index.html">Derese Getaneh</a>
 
-    <button class="menu" data-menu aria-label="Open navigation" aria-expanded="false">
-      Menu
-    </button>
+    <nav class="nav" data-nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academic-journey.html">Academic Journey</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="research.html" class="active" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="projects.html">Projects</a>
+      <a href="student-impact.html">Student Impact</a>
+      <a href="legacy.html">Legacy</a>
+      <a href="contact.html">Contact</a>
+      <a href="cv.html">CV</a>
+      <a class="platform" data-platform href="#">Teacher Platform &rarr;</a>
+    </nav>
 
-    <nav class="nav" data-nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a> <a href="academic-journey.html">Academic Journey</a>
-<a href="teaching.html">Teaching</a>
-<a href="research.html" class="active" aria-current="page">Research</a>
-<a href="publications.html">Publications</a>
-<a href="achievements.html">Achievements</a>
-<a href="projects.html">Projects</a>
-<a href="student-impact.html">Student Impact</a>
-<a href="legacy.html">Legacy</a>
-<a href="contact.html">Contact</a>
-<a href="cv.html">CV</a>
-<a class="platform" data-platform href="#">Teacher Platform &rarr;</a></nav>
-</div>
+    <div class="header-controls">
+      <button class="menu" data-menu aria-label="Open navigation" aria-expanded="false">
+        Menu
+      </button>
+    </div>
+  </div>
 </header>
 
 <main id="main">
@@ -515,25 +520,57 @@
 </main>
 
 <footer>
-  <div class="wrap footer-grid">
-    <span>&copy; <span data-year></span> Derese Getaneh Woldemariam</span>
-    <span>English Language Teacher &middot; Debrebrehan</span>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Derese Getaneh Woldemariam</strong>
+        <p>Educator &middot; English Language Trainer &middot; Academic Professional</p>
+        <p class="footer-tagline">Teach with purpose, inspire with passion.</p>
+      </div>
+
+      <div class="footer-nav-col">
+        <div class="footer-nav-heading">Navigation</div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="academic-journey.html">Journey</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="index.html#viva">VIVA</a>
+          <a href="projects.html">Projects</a>
+          <a href="cv.html">CV</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-contact-col">
+        <div class="footer-nav-heading">Contact</div>
+        <div class="footer-contact-links">
+          <a href="tel:0921130929">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>0921130929</span>
+          </a>
+          <a href="https://t.me/dagiboss11223344" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.66c.29-1.25-.44-1.74-1.64-1.29L3.16 9.98c-1.17.47-1.16 1.12-.21 1.41l4.4 1.37 10.18-6.42c.48-.29.92-.13.56.19l-8.25 7.44-.31 4.63c.45 0 .65-.21.91-.45l2.18-2.12 4.53 3.34c.84.46 1.44.22 1.65-.77l3.14-14.94z"/></svg>
+            <span>@dagiboss11223344</span>
+          </a>
+          <a href="https://www.facebook.com/search/top?q=Dere%20Getaneh%20Woldemariam%20Agune" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a href="mailto:deresegech@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>deresegech@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> Derese Getaneh Woldemariam. All rights reserved.</span>
+      <span class="footer-credit">Made with <span class="heart" aria-hidden="true">&hearts;</span> by Thomas</span>
+    </div>
   </div>
 </footer>
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
